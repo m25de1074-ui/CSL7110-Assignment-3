@@ -35,11 +35,12 @@ It is structured as a sequence of tasks (1–12), each building on the previous.
 
 ```bash
 .
-├── notebook.ipynb          # Main implementation (Tasks 1–12)
+├── Assignment 3 main.ipynb          # Main implementation (Tasks 1–12)
 ├── README.md               # Project documentation
-├── data/
-│   ├── movies.csv
-│   └── ratings.csv
+├── links.csv
+├── movies.csv
+├── ratings.csv
+└── tags.csv
 ```
 
 ---
